@@ -1,0 +1,46 @@
+
+.Card {
+  width: 280px;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  padding-bottom: 20px;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+  }
+
+  .card_img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #f5f6fa;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .Card_title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    margin: 15px 15px 8px;
+  }
+
+  .Card_rating {
+    font-size: 14px;
+    color: #e6a700;
+    margin: 0 15px 10px;
+    font-weight: 600;
+  }
+
+  .Card_Description {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0 15px;
+  }
+}

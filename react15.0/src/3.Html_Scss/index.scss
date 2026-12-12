@@ -1,0 +1,50 @@
+$color-neon : chartreuse;
+
+@mixin align-center(){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sass{
+    height: 100vh;
+    width: 100%;
+    background: black;
+    color:$color-neon ;
+    @include align-center();
+
+    .form{
+    height: 300px;
+    width: 300px;
+    border: 1px solid $color-neon;
+    @include align-center();
+    flex-direction: column;
+    gap: 10px;
+      
+     input{
+        padding: 10px;
+        width: 80%;
+        &:focus{
+            caret-color: red;
+            outline: none;
+        }
+     }
+
+    
+
+     button{
+        padding: 10px;
+        width: 250px;
+        background: black;
+        color: $color-neon;
+        font-weight: 800;
+
+        &:hover{
+            background: red;
+            cursor: pointer;
+        }
+     }
+
+   }
+}
+

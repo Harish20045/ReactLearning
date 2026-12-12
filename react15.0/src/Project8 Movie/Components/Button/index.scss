@@ -1,0 +1,50 @@
+
+.movie-btn {
+  padding: 12px 25px;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  margin: 10px;
+
+  &.primary {
+    background: #e50914;
+    color: white;
+
+    &:hover {
+      background: #b20710;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(229, 9, 20, 0.4);
+    }
+  }
+
+  &.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid #e50914;
+
+    &:hover {
+      background: #e50914;
+      color: white;
+    }
+  }
+
+  &.outline {
+    background: #222;
+    color: #ff3333;
+    border: 1px solid #ff3333;
+
+    &:hover {
+      background: #ff3333;
+      color: white;
+    }
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+}
